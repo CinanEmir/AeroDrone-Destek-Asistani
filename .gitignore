@@ -1,0 +1,16 @@
+.env
+
+venv/
+env/
+.venv/
+
+destek_talepleri.json
+
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+.DS_Store
+Thumbs.db

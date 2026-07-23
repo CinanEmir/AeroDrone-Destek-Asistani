@@ -1,0 +1,154 @@
+KATEGORİ 1: UÇUŞ VE NAVİGASYON (RTK & GPS)
+Soru 1: Ekranda "ERR-GPS-01: Uydu Sinyali Kaybedildi" hatası alıyorum, dron sürükleniyor.
+Çözüm: Bu hata, dronun kapalı alanda veya yüksek binaların arasında uçurulmasından kaynaklanır. Dronu açık bir alana indirin, kumanda üzerinden "ATTI Mode" (Manuel mod) anahtarını kapatıp tekrar "GPS Mode" konumuna alın. En az 12 uydu kilitlenmeden kalkış yapmayın.
+
+Soru 2: Pusula (Compass) kalibrasyonu sürekli başarısız oluyor.
+Çözüm: Manyetik parazit sorunu yaşıyorsunuz. Dronu metal yüzeylerden, betonarme demirlerinden veya yüksek gerilim hatlarından en az 10 metre uzağa taşıyın. Uygulama üzerinden "Sensörler > Pusula > Kalibre Et" adımlarını izleyerek dronu kendi etrafında yatay ve dikey olarak 360 derece döndürün.
+
+Soru 3: RTK baz istasyonuna bağlanamıyorum, konum hassasiyeti santimetre seviyesine düşmüyor.
+Çözüm: RTK modülünün anten bağlantılarını kontrol edin. Eğer "NTRIP Ağına Bağlanılamadı" uyarısı varsa, kumandanın internet bağlantısını (Wi-Fi/Sim Kart) kontrol edin ve AeroDrone ağ ayarlarından NTRIP kullanıcı adı ve şifrenizi yeniden girin.
+
+Soru 4: Havada asılı kalma (Hover) sırasında dron kendi ekseninde yavaşça dönüyor (Yaw Drift).
+Çözüm: Kumandanın sağ veya sol çubuğunda (joystick) yay gevşemesi olabilir. AeroDrone uygulamasından "Kumanda Ayarları > Çubuk Kalibrasyonu (Stick Calibration)" menüsüne girin ve kalibrasyon işlemini tamamlayın.
+
+Soru 5: "Manyetik Alan Uyarısı: Güvenli İniş Yapın" uyarısı çıkıyor.
+Çözüm: Endüstriyel tesisler veya maden sahaları gibi yoğun manyetik alanlarda uçuyorsunuz. Uçuş rotanızı değiştirin veya cihazı manuel olarak güvenli bir noktaya indirin.
+
+Soru 6: "Maksimum Uçuş İrtifasına Ulaşıldı" hatası veriyor, daha yükseğe çıkamıyorum.
+Çözüm: Sivil havacılık kuralları gereği varsayılan limit 120 metredir. Eğer özel izniniz varsa, uygulamadan "Güvenlik > Maksimum İrtifa" ayarını 500 metreye kadar güncelleyebilirsiniz.
+
+Soru 7: Uçuşa Yasak Bölge (NFZ) uyarısı alıyorum, dron motorları çalışmıyor.
+Çözüm: AeroDrone web sitesine girerek sivil havacılık izninizi (Unlock Certificate) sisteme yükleyin. Onaylandıktan sonra uygulamadaki "NFZ Kilit Açma" menüsünden sertifikanızı drona senkronize edin.
+
+Soru 8: Eve Dönüş (RTH) komutu verdim ama dron engellere çarpacak gibi düz uçuyor.
+Çözüm: RTH irtifanız çok düşük ayarlanmış. Çevrenizdeki en yüksek binayı/ağacı baz alarak "Güvenlik > RTH İrtifası" değerini o engelden en az 20 metre daha yükseğe (örn. 80m) ayarlayın.
+
+Soru 9: Ekranda sürekli "Zayıf Uydu Sinyali" kırmızı uyarısı yanıp sönüyor.
+Çözüm: Üstteki GPS modülünün üzeri tozlanmış veya karbon fiber kapak zarar görmüş olabilir. Fiziksel bir engel yoksa, Kp indeksinin (güneş patlamaları) yüksek olduğu günlerde bu durum normaldir.
+
+Soru 10: Dron düz uçması komutu verildiğinde hafif sağa doğru yengeç yürüyüşü yapıyor.
+Çözüm: Rüzgar direnci veya IMU kalibrasyon hatası. Dronu düz bir zemine koyun, motorlar kapalıyken "Sensörler > IMU Kalibrasyonu" işlemini başlatın. Cihaz soğukken yapılması tavsiye edilir.
+
+KATEGORİ 2: BATARYA VE GÜÇ YÖNETİMİ
+Soru 11: Akıllı batarya "Hücre Voltaj Dengesizliği" hatası veriyor.
+Çözüm: Bataryadaki 6 hücreden birinin voltajı diğerlerinden 0.1V daha düşüktür. Bataryayı akıllı şarj istasyonuna takıp "Balanslı Şarj (Balance Charge)" modunda %100 dolana kadar bekletin.
+
+Soru 12: Batarya uçuş sırasında %40'tan aniden %15'e düşüyor.
+Çözüm: Batarya ömrünü (Cycle Count) doldurmuş olabilir. Uygulamadan "Batarya Bilgisi > Döngü Sayısı"na bakın. Döngü 200'ü geçmişse veya iç direnç yüksekse uçuş güvenliği için bataryayı geri dönüşüme yollayın.
+
+Soru 13: Batarya şarj aletine takılı ama kırmızı ışık yanıp sönüyor ve şarj olmuyor.
+Çözüm: Batarya sıcaklığı çok yüksektir (Örn: uçuştan hemen sonra). Şarj istasyonları güvenlik amacıyla hücreler 40 derecenin altına düşmeden şarjı başlatmaz. Bataryanın 30 dakika soğumasını bekleyin.
+
+Soru 14: Kışın uçuş yaparken "Düşük Sıcaklık Uyarısı" alıyorum.
+Çözüm: Lityum Polimer piller soğukta performans kaybeder. Uçuştan önce bataryaları oda sıcaklığında (20-25 derece) bekletin veya cihazın "Kendi Kendini Isıtma (Self-Heating)" modunu aktif ederek bataryanın 15 dereceye ulaşmasını bekleyin.
+
+Soru 15: Dronu güç düğmesine uzun basarak kapatmaya çalışıyorum ama kapanmıyor.
+Çözüm: Güç yönetim kartı (BMS) kilitlenmiştir. Bataryanın üzerindeki düğmeye 10 saniye basılı tutarak donanımsal sıfırlama (Hard Reset) yapın. Kapanmazsa bataryayı kızaktan fiziksel olarak çıkarın.
+
+Soru 16: "Batarya Tanınmıyor veya Orijinal Değil" hatası ekranda beliriyor.
+Çözüm: Batarya üzerindeki altın sarısı bağlantı pinlerinde oksitlenme veya kir vardır. Pinleri izopropil alkol ve yumuşak bir fırça ile temizleyip tekrar takın.
+
+Soru 17: Uçuş sırasında ani manevra yapınca voltaj uyarısı çalıyor.
+Çözüm: Yüksek amper çekimi (Burst) sırasında voltajın anlık düşmesi normaldir. Eğer uyarı manevra sonrası kayboluyorsa sorun yoktur. Ancak uyarı kalıcıysa, bataryanızın kapasitesi zayıflamıştır.
+
+Soru 18: Bataryamın dış kasasında hafif bir şişme (şişkinlik) fark ettim.
+Çözüm: Şişmiş Lityum bataryalar KESİNLİKLE kullanılmamalıdır. Yanma ve patlama riski vardır. Bataryayı tuzlu suya batırarak tamamen deşarj edin ve elektronik atık kutusuna atın.
+
+Soru 19: Şarj aleti fanları çalışmıyor ve çok ısınıyor.
+Çözüm: Şarj aletinin havalandırma ızgaraları tıkanmıştır. Cihazın fişini çekin, ızgaralardaki tozları hava kompresörü ile temizleyin.
+
+Soru 20: Akıllı eve dönüş sırasında cihaz kalan pili hesaplayamıyor.
+Çözüm: Cihazın ağırlık ayarları yanlış girilmiştir. Dronun üzerine ek bir kamera veya faydalı yük taktıysanız, yazılımdan "Yük Ayarları" kısmını güncelleyin ki cihaz rüzgar ve ağırlığa göre pili doğru hesaplasın.
+
+KATEGORİ 3: KAMERA VE GİMBAL SİSTEMLERİ
+Soru 21: Gimbal motoru aşırı yük (Motor Overload) hatası veriyor.
+Çözüm: Dronu açmadan önce gimbal koruyucu plastik kapağı (Gimbal Protector) çıkarmayı unutmuş olabilirsiniz. Dronu kapatın, kapağı çıkarın ve tekrar açın. Kapak yoksa lensin etrafında toz/kum sıkışması olup olmadığını kontrol edin.
+
+Soru 22: Kamera görüntüsündeki ufuk çizgisi eğri (yamuk) duruyor.
+Çözüm: Gimbal kalibrasyonu bozulmuştur. Dronu tamamen düz ve terazide olan bir masaya koyun, "Kamera Ayarları > Gimbal > Otomatik Kalibrasyon" seçeneğine tıklayın. İşlem bitene kadar masayı sarsmayın.
+
+Soru 23: Çektiğim videolarda dalgalanma (Jello Efekti) oluşuyor.
+Çözüm: Jello efekti donanımsal titreşimden kaynaklanır. Gimbalı drona bağlayan kauçuk sönümleyicilerin (Damper) yırtılıp yırtılmadığını kontrol edin. Ayrıca pervanelerde ufak çatlaklar varsa bu titreşime sebep olur.
+
+Soru 24: Ekranda telemetri verileri var ama kamera görüntüsü tamamen siyah.
+Çözüm: Kameradan ana karta giden ince film şerit kablo (Flex Cable) hasar görmüş veya yuvasından çıkmıştır. Donanımsal bir sorundur, teknik serviste kablonun değişmesi gerekir.
+
+Soru 25: SD Kart biçimlendirme (Format) hatası veriyor, video kaydedilemiyor.
+Çözüm: 4K video kaydı için kartın yazma hızının yetersiz olması muhtemeldir. En az V30 veya U3 sınıfı bir MicroSD kart kullanın. Kartı bilgisayarda değil, doğrudan dron uygulaması üzerinden "Formatla" seçeneği ile biçimlendirin.
+
+Soru 26: Termal kamera sıcaklık değerlerini yanlış ölçüyor.
+Çözüm: Termal sensör (Radiometric) çevresel koşullara göre kalibre edilmelidir. Uygulamadan ortam sıcaklığı ve nem değerlerini manuel olarak güncelleyin ve FFC (Flat Field Correction) işlemini tetikleyin.
+
+Soru 27: Kamera odaklama (Focus) yapmıyor, görüntü bulanık.
+Çözüm: Otofokus motoru takılmış olabilir. Ekranda netlemek istediğiniz yere dokunup manuel odaklama yapmayı deneyin. Düzelmezse lensin üzerindeki koruyucu filtreyi mikrofiber bezle silin.
+
+Soru 28: Şiddetli rüzgarda gimbal titriyor ve görüntü kayıyor.
+Çözüm: Yüksek rüzgar direncinde gimbal motorları gücünü aşabilir. "Gimbal Modu"nu "Takip (Follow)" yerine "FPV Modu"na alarak rüzgar yükünü hafifletebilirsiniz.
+
+Soru 29: Görüntü aktarım sinyali (OcuSync) sürekli kopuyor, ekran donuyor.
+Çözüm: Kumanda antenlerinin yönü yanlış çevrilmiştir. Antenlerin sivri uçları drona bakmamalıdır; antenlerin geniş düz yüzeyleri drona paralel olacak şekilde açınızı ayarlayın.
+
+Soru 30: Tarım dronunda NDVI (Bitki Sağlığı) sensör verileri senkronize olmuyor.
+Çözüm: Işık sensörü (Sunlight Sensor) kalibrasyonu eksiktir. Dronun tepesinde bulunan ışık sensörünün üzerini gölgelemeyin ve bulutlu havalarda kalibrasyonu yenileyin.
+
+KATEGORİ 4: OTONOM GÖREV VE HARİTALAMA
+Soru 31: Bilgisayarda çizdiğim otonom uçuş görevini (Waypoint) drona yükleyemiyorum.
+Çözüm: Çizdiğiniz rotadaki bazı noktalar dronun maksimum irtifa veya mesafe sınırlarını aşıyor. Rotayı kontrol edip kırmızı ile işaretlenmiş hatalı ara noktaları (Waypoint) limitler dahiline çekin.
+
+Soru 32: LiDAR çarpışma önleyici sensör "Kör Nokta Uyarısı" veriyor.
+Çözüm: LiDAR sensörünün optik camında leke, böcek kalıntısı veya parmak izi vardır. Sensör camını alkollü bezle temizleyin. Yoğun sisli veya yağmurlu havalarda LiDAR dalgaları geri sekeceği için bu uyarı normaldir.
+
+Soru 33: Tarım dronu arazi takip modunda (Terrain Follow) aniden yukarı tırmanıyor.
+Çözüm: Aşağı bakan radar sistemi suyu veya parlak cam seraları katı bir engel gibi algılayabilir. Su birikintisi veya yansıtıcı yüzeylerin üzerinden geçerken radar hassasiyetini yazılımdan %50'ye düşürün.
+
+Soru 34: İlaçlama sisteminde sıvı akışı düzensiz veya basınç uyarısı veriyor.
+Çözüm: Püskürtme nozulları (Uçları) tıkanmıştır. Tankı boşaltın, nozulları söküp temiz suda fırçalayın. Ayrıca sistemde hava kalmış olabilir; borulardaki havayı almak için tahliye valfini açıp 5 saniye pompayı çalıştırın.
+
+Soru 35: Çekilen haritalama fotoğraflarını birleştirirken program hata veriyor.
+Çözüm: Otonom görev sırasındaki fotoğraf örtüşme (Overlap) oranınız çok düşüktür. Sağlıklı bir 3D modelleme veya haritalama için Front Overlap (Ön örtüşme) oranını %80, Side Overlap (Yan örtüşme) oranını %70 olarak ayarlayın.
+
+Soru 36: Yazılım güncellemesi (Firmware Update) %99'da takılı kaldı.
+Çözüm: Asla cihazı kapatmayın, donanımsal arızaya yol açabilir. Kumandanın ve cihazın internet bağlantısını kontrol edin. Bazen yükleme sonrası kurulum 15 dakika sürebilir, bekleyin.
+
+Soru 37: 3D modelleme uçuşu yaparken AeroDrone uygulaması tablet üzerinde çöküyor.
+Çözüm: Tabletinizin RAM kapasitesi yetersiz kalıyordur. Haritalama esnasında cihazın önbelleği dolar. Arka planda çalışan tüm uygulamaları kapatın ve harita önbelleğini (Clear Cache) uygulama ayarlarından temizleyin.
+
+Soru 38: Ortada hiçbir engel yokken cihaz sürekli "Engel Tespit Edildi" diyerek duruyor.
+Çözüm: Güneş ışığı doğrudan ön sensörlere vuruyordur (Özellikle sabah erken veya gün batımı saatlerinde). Optik sensörler parlamayı engel sanır. Güneşe karşı uçarken engel tanıma sistemini geçici olarak kapatın.
+
+Soru 39: Pil değiştirmek için görevi durdurdum, kaldığı yerden devam (Resume Mission) edemiyorum.
+Çözüm: Dronu indirdikten sonra görevi tamamen iptal tuşuna basmış olabilirsiniz. Sadece RTH (Eve Dön) tuşuna basarak cihazı çağırın. Pil değiştirdikten sonra ekranda beliren "Göreve Kaldığı Yerden Devam Et" butonuna tıklayın.
+
+Soru 40: Tarım görevinde hesaplanan alan ile gerçek alan birbirini tutmuyor.
+Çözüm: Harita altlığındaki Google Earth veya uydu görüntüsü kaymış olabilir. Daha keskin alan hesabı için harita üzerinden elle çizim yapmak yerine, kumandayı elinize alıp arazinin sınırlarında yürüyerek köşe noktalarını GPS üzerinden belirleyin.
+
+KATEGORİ 5: MOTOR VE ESC (HIZ KONTROLCÜSÜ)
+Soru 41: Bataryayı taktığımda ESC'lerden sürekli dıt-dıt-dıt diye uyarı sesi geliyor.
+Çözüm: ESC sinyal kablosu uçuş kontrolcüye tam oturmamış veya kumandadaki gaz kolu (Throttle) en alt konumda değildir. Gaz kolunu en aşağıya çekin, ses kesilmezse kabloları kontrol edin.
+
+Soru 42: "Motor Devir Dengesizliği (RPM Inconsistency)" uyarısı veriyor.
+Çözüm: Pervanelerden birinin aerodinamik yapısı bozulmuş olabilir. Pervanelerde ezilme, yamulma veya aşınma varsa motor aynı kaldırma kuvvetini üretmek için daha fazla zorlanır. Sorunlu pervaneyi yenisiyle değiştirin.
+
+Soru 43: Dron uçarken garip bir vızıltı (arı gibi) çıkarıyor ve gövde titriyor.
+Çözüm: Pervane uçlarında ufak bir çentik veya kırık vardır. Milimetrik bir kırık bile binlerce devirle dönen motorda büyük bir rezonans yaratır. Lütfen 4 pervaneyi de elle kontrol edin.
+
+Soru 44: Uçuş sırasında "Motor 3: Aşırı Akım (Overcurrent)" hatası ekrana düşüyor.
+Çözüm: Motorun içine küçük bir metal parçası, taş veya toz kaçmış olabilir. Bu durum motorun dönmesini zorlaştırarak fazla akım çekmesine sebep olur. Dronu kapatıp Motor 3'ün içini basınçlı hava ile temizleyin.
+
+Soru 45: Kalkış yapmak için gaz verdiğimde dron kendi etrafında takla atıyor (Flipping).
+Çözüm: Pervaneleri yanlış yönlü motorlara taktınız. Saat Yönü (CW) pervaneler gri işaretli motorlara, Saat Yönü Tersine (CCW) dönen pervaneler siyah işaretli motorlara takılmalıdır. Pervane yerlerini değiştirin.
+
+Soru 46: İnişten sonra motorlara dokunduğumda el yakacak kadar sıcak oluyor.
+Çözüm: Dronun yük kapasitesini aşmışsınızdır veya deniz seviyesinden çok yüksekte ince havada (High Altitude) uçuyorsunuzdur. Havanın yoğunluğu azaldıkça motorlar havaya tutunmak için aşırı güç harcar, ağırlığı azaltın.
+
+Soru 47: ESC donanım sürümü uyumsuzluğu (Firmware Mismatch) hatası veriyor.
+Çözüm: Dronun dört ESC biriminden birinin yazılımı güncellenirken yarım kalmış. AeroDrone uygulamasından "Sistemi Onar (System Repair)" modunu çalıştırarak tüm ESC'lerin yazılımlarının eşitlenmesini sağlayın.
+
+Soru 48: "Rölanti Devri Çok Düşük (Idling Speed Low)" uyarısı ile motorlar çalışmıyor.
+Çözüm: İklim şartları çok soğuksa motor yağı/gres katılaşmış olabilir. Pervaneleri elinizle hafifçe çevirerek rulmanları gevşetin. Uygulama üzerinden motor başlangıç devrini %5 artırın.
+
+Soru 49: Motorlardan sürtünme veya kum hışırtısı gibi bir ses geliyor.
+Çözüm: Rulmanların (Bearings) içine toz veya ince kum girmiştir. Motorların uzun ömürlü olması için rulman değişim kiti alarak serviste değişim yaptırmanız gerekmektedir, yağ sıkmak tozu daha çok çamurlaştırır.
+
+Soru 50: Acil durum motor kapatma (Kill Switch) komutu nasıl çalışır?
+Çözüm: Sadece dron kontrolden çıktığında ve acil bir çarpışma tehlikesinde kullanılmalıdır. Kumanda üzerindeki iki joystiği aynı anda alt-içe (veya alt-dışa) doğru çapraz çekip 2 saniye beklerseniz motorlar havada tamamen durur ve dron düşer.
